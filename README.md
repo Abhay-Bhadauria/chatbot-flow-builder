@@ -1,16 +1,98 @@
-# React + Vite
+# 💬 Chatbot Flow Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/React-18-blue)]()
+[![Vite](https://img.shields.io/badge/Vite-Frontend-purple)]()
+[![React Flow](https://img.shields.io/badge/ReactFlow-FlowBuilder-green)]()
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-Styling-cyan)]()
 
-Currently, two official plugins are available:
+A visual chatbot flow builder built using **React + React Flow**, allowing users to create, connect, and manage conversation flows using drag-and-drop nodes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📌 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🧩 Drag and drop Message Nodes
+- 🔗 Connect nodes visually
+- 🔒 Restrict multiple outgoing edges per node
+- 🧠 Flow validation before saving
+- 🌙 Dark mode toggle
+- ⚡ Snap-to-grid alignment
+- 🗂 Extensible node system (Node Registry Pattern)
+- 🎯 Clean modular component structure
+- 🖱 Context menu support (delete node)
+- 🛠 Scalable architecture for future node types
+
+---
+
+## 🏗 Architecture
+
+This project follows a **Node Registry Pattern**.
+
+
+---
+
+## 📌 Features
+
+- 🧩 Drag and drop Message Nodes
+- 🔗 Connect nodes visually
+- 🔒 Restrict multiple outgoing edges per node
+- 🧠 Flow validation before saving
+- 🌙 Dark mode toggle
+- ⚡ Snap-to-grid alignment
+- 🗂 Extensible node system (Node Registry Pattern)
+- 🎯 Clean modular component structure
+- 🖱 Context menu support (delete node)
+- 🛠 Scalable architecture for future node types
+
+---
+
+## 🏗 Architecture
+
+This project follows a **Node Registry Pattern**.
+
+
+To add a new node type:
+
+1. Create a new component (e.g., `ImageNode.jsx`)
+2. Register it inside `nodeRegistry.js`
+3. It automatically appears in the Nodes Panel
+4. No modification in core logic required
+
+This makes the system scalable and maintainable.
+
+---
+
+## 🛠 Tech Stack
+
+- React (Vite)
+- React Flow
+- Tailwind CSS
+- UUID
+- JavaScript (ES6+)
+
+---
+
+## 📂 Project Structure
+
+
+
+chatbot-flow-builder/
+│
+├── public/
+├── src/
+│ ├── components/
+│ │ ├── TextNode.jsx
+│ │ ├── NodesPanel.jsx
+│ │ └── SettingsPanel.jsx
+│ │
+│ ├── nodeRegistry.js
+│ ├── App.jsx
+│ └── main.jsx
+│
+├── index.html
+├── package.json
+├── tailwind.config.js
+└── vite.config.js
